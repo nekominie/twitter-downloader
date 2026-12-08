@@ -1,0 +1,29 @@
+# Entorno y secretos
+.env
+.env.local
+
+# Datos sensibles (cookies de X/Twitter)
+data/*
+!data/.gitkeep
+
+# Archivos temporales de descarga
+tmp/
+*.mp4
+*.part
+*.ytdl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+backend/.venv/
+.venv/
+
+# Frontend (Vue / Vite)
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# Sistema
+.DS_Store
+Thumbs.db
